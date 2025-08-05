@@ -32,6 +32,7 @@ const Hero = () => {
       <div className="absolute top-20 left-20 w-72 h-72 bg-gradient-to-br from-blue-400/20 to-purple-400/20 rounded-full blur-3xl"></div>
       <div className="absolute bottom-20 right-20 w-96 h-96 bg-gradient-to-br from-pink-400/20 to-orange-400/20 rounded-full blur-3xl"></div>
       <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-gradient-to-br from-green-400/10 to-blue-400/10 rounded-full blur-2xl"></div>
+      
       <div className="container-wide mx-auto flex justify-center">
         <motion.div
           variants={containerVariants}
@@ -90,7 +91,6 @@ const Hero = () => {
               </motion.button>
             </motion.div>
           </motion.div>
-        </motion.div>
 
           {/* Right Side - Profile Image */}
           <motion.div
@@ -111,15 +111,15 @@ const Hero = () => {
               <span className="relative z-10 hidden">A</span>
             </div>
             
-                         {/* Social Links below the image */}
-             <div className="flex space-x-3 sm:space-x-4 md:space-x-6">
+            {/* Social Links below the image */}
+            <div className="flex space-x-3 sm:space-x-4 md:space-x-6">
               <motion.a
                 whileHover={{ scale: 1.1, y: -3 }}
                 whileTap={{ scale: 0.95 }}
                 href="https://github.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                                 className="w-8 h-8 sm:w-10 sm:h-10 md:w-12 md:h-12 bg-gradient-to-br from-gray-800 to-gray-900 rounded-full flex items-center justify-center text-white hover:from-gray-700 hover:to-gray-800 transition-all duration-200 shadow-lg hover:shadow-xl"
+                className="w-8 h-8 sm:w-10 sm:h-10 md:w-12 md:h-12 bg-gradient-to-br from-gray-800 to-gray-900 rounded-full flex items-center justify-center text-white hover:from-gray-700 hover:to-gray-800 transition-all duration-200 shadow-lg hover:shadow-xl"
               >
                 <FaGithub size={16} className="sm:text-lg md:text-xl" />
               </motion.a>
@@ -130,7 +130,7 @@ const Hero = () => {
                 href="https://linkedin.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                                 className="w-8 h-8 sm:w-10 sm:h-10 md:w-12 md:h-12 bg-gradient-to-br from-blue-600 to-blue-700 rounded-full flex items-center justify-center text-white hover:from-blue-500 hover:to-blue-600 transition-all duration-200 shadow-lg hover:shadow-xl"
+                className="w-8 h-8 sm:w-10 sm:h-10 md:w-12 md:h-12 bg-gradient-to-br from-blue-600 to-blue-700 rounded-full flex items-center justify-center text-white hover:from-blue-500 hover:to-blue-600 transition-all duration-200 shadow-lg hover:shadow-xl"
               >
                 <FaLinkedin size={16} className="sm:text-lg md:text-xl" />
               </motion.a>
@@ -141,7 +141,7 @@ const Hero = () => {
                 href="https://youtube.com/@AbhiMusicKeys"
                 target="_blank"
                 rel="noopener noreferrer"
-                                 className="w-8 h-8 sm:w-10 sm:h-10 md:w-12 md:h-12 bg-gradient-to-br from-red-600 to-red-700 rounded-full flex items-center justify-center text-white hover:from-red-500 hover:to-red-600 transition-all duration-200 shadow-lg hover:shadow-xl"
+                className="w-8 h-8 sm:w-10 sm:h-10 md:w-12 md:h-12 bg-gradient-to-br from-red-600 to-red-700 rounded-full flex items-center justify-center text-white hover:from-red-500 hover:to-red-600 transition-all duration-200 shadow-lg hover:shadow-xl"
               >
                 <FaYoutube size={16} className="sm:text-lg md:text-xl" />
               </motion.a>
