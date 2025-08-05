@@ -90,11 +90,12 @@ const Hero = () => {
               </motion.button>
             </motion.div>
           </motion.div>
+        </motion.div>
 
           {/* Right Side - Profile Image */}
           <motion.div
             variants={itemVariants}
-            className="flex-shrink-0 relative z-10 flex flex-col items-center lg:ml-8"
+            className="flex-shrink-0 relative z-10 flex flex-col items-center justify-center lg:ml-8"
           >
             {/* Main Profile Image */}
             <div className="w-40 h-40 sm:w-48 sm:h-48 md:w-56 md:h-56 lg:w-64 lg:h-64 rounded-full bg-gradient-to-br from-blue-500 via-purple-500 to-pink-500 flex items-center justify-center text-white text-4xl sm:text-5xl md:text-6xl font-bold shadow-2xl border-4 sm:border-6 lg:border-8 border-white/20 backdrop-blur-sm relative animate-pulse-glow mb-6 sm:mb-8 overflow-hidden">

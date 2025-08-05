@@ -3,7 +3,6 @@ import { motion } from 'framer-motion';
 import { 
   FaCode, 
   FaShieldAlt, 
-  FaCloud, 
   FaLightbulb, 
   FaVideo, 
   FaUsers 
