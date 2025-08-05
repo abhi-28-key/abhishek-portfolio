@@ -89,7 +89,6 @@ const Hero = () => {
                 Get In Touch
               </motion.button>
             </motion.div>
-          </motion.div>
 
           {/* Right Side - Profile Image */}
           <motion.div
@@ -97,8 +96,17 @@ const Hero = () => {
             className="flex-shrink-0 relative z-10 flex flex-col items-center lg:ml-8"
           >
             {/* Main Profile Image */}
-            <div className="w-48 h-48 lg:w-64 lg:h-64 rounded-full bg-gradient-to-br from-blue-500 via-purple-500 to-pink-500 flex items-center justify-center text-white text-6xl font-bold shadow-2xl border-8 border-white/20 backdrop-blur-sm relative animate-pulse-glow mb-8">
-              <span className="relative z-10">A</span>
+            <div className="w-48 h-48 lg:w-64 lg:h-64 rounded-full bg-gradient-to-br from-blue-500 via-purple-500 to-pink-500 flex items-center justify-center text-white text-6xl font-bold shadow-2xl border-8 border-white/20 backdrop-blur-sm relative animate-pulse-glow mb-8 overflow-hidden">
+              <img 
+                src="/profile.jpg" 
+                alt="NAYAKANTI ABISHEK KUMAR" 
+                className="w-full h-full object-cover rounded-full"
+                onError={(e) => {
+                  e.target.style.display = 'none';
+                  e.target.nextSibling.style.display = 'flex';
+                }}
+              />
+              <span className="relative z-10 hidden">A</span>
             </div>
             
             {/* Social Links below the image */}
