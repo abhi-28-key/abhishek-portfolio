@@ -69,14 +69,14 @@ button {
 .container {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 2rem;
+  padding: 0 1rem;
   width: 100%;
 }
 
 .container-wide {
   max-width: 1400px;
   margin: 0 auto;
-  padding: 0 2rem;
+  padding: 0 1rem;
   width: 100%;
 }
 
@@ -363,7 +363,7 @@ button {
   }
   
   .container, .container-wide {
-    padding: 0 1rem;
+    padding: 0 0.5rem;
   }
   
   .card {
@@ -407,6 +407,21 @@ button {
   }
 }
 
+/* Extra small mobile devices */
+@media (max-width: 360px) {
+  .container, .container-wide {
+    padding: 0 0.25rem;
+  }
+  
+  .section {
+    padding: 2rem 0;
+  }
+  
+  #home {
+    padding: 1rem 0;
+  }
+}
+
 /* Custom animations for floating elements */
 @keyframes float {
   0%, 100% {
@@ -436,9 +451,9 @@ button {
 
 /* Additional responsive improvements */
 @media (max-width: 640px) {
-  .container {
-    padding-left: 1rem;
-    padding-right: 1rem;
+  .container, .container-wide {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
   }
   
   .card {
