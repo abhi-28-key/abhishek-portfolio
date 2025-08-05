@@ -71,28 +71,38 @@ const Navbar = () => {
           <motion.button
             whileTap={{ scale: 0.95 }}
             onClick={() => setIsOpen(!isOpen)}
-            className="lg:hidden text-gray-700"
+            className="lg:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors duration-200"
           >
-            {isOpen ? <FaTimes size={24} /> : <FaBars size={24} />}
+            {isOpen ? <FaTimes size={20} className="text-gray-700" /> : <FaBars size={20} className="text-gray-700" />}
           </motion.button>
         </div>
 
         {/* Mobile Navigation */}
+        {isOpen && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.2 }}
+            className="lg:hidden fixed inset-0 bg-black/20 z-40"
+            onClick={() => setIsOpen(false)}
+          />
+        )}
         <motion.div
-          initial={{ opacity: 0, height: 0 }}
+          initial={{ opacity: 0, y: -20 }}
           animate={{
             opacity: isOpen ? 1 : 0,
-            height: isOpen ? 'auto' : 0
+            y: isOpen ? 0 : -20
           }}
           transition={{ duration: 0.3 }}
-          className="lg:hidden overflow-hidden bg-white border-t border-gray-200"
+          className="lg:hidden absolute top-full left-0 right-0 bg-white/95 backdrop-blur-md shadow-lg rounded-b-lg border border-gray-200/50 z-50"
         >
-          <div className="py-4 space-y-2">
+          <div className="py-2">
             {navItems.map((item) => (
               <button
                 key={item.name}
                 onClick={() => scrollToSection(item.href)}
-                className="block w-full text-left px-4 py-2 text-gray-700 hover:text-primary hover:bg-gray-50 transition-colors duration-200"
+                className="block w-full text-left px-4 py-3 text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-colors duration-200 font-medium"
               >
                 {item.name}
               </button>
