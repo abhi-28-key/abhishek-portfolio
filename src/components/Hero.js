@@ -90,7 +90,6 @@ const Hero = () => {
               </motion.button>
             </motion.div>
           </motion.div>
-        </motion.div>
 
           {/* Right Side - Profile Image */}
           <motion.div
