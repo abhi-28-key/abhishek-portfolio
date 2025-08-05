@@ -86,7 +86,7 @@ const Contact = () => {
           Get In Touch
         </motion.h2>
 
-        <div className="grid md:grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
           {/* Contact Form */}
           <motion.div
             variants={containerVariants}
@@ -180,7 +180,7 @@ const Contact = () => {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
-            className="space-y-8"
+            className="space-y-8 lg:pl-8"
           >
             <motion.div variants={itemVariants}>
               <h3 className="text-2xl font-bold text-gray-900 mb-6">
@@ -201,16 +201,16 @@ const Contact = () => {
               {/* Email */}
               <motion.div 
                 whileHover={{ scale: 1.02 }}
-                className="flex items-center p-4 bg-white rounded-lg shadow-md border border-gray-100"
+                className="flex items-center p-4 bg-white rounded-lg shadow-md border border-gray-100 hover:shadow-lg transition-all duration-200"
               >
-                <div className="w-10 h-10 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center text-white mr-4">
-                  <FaEnvelope size={16} />
+                <div className="w-12 h-12 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center text-white mr-4 flex-shrink-0">
+                  <FaEnvelope size={18} />
                 </div>
-                <div>
-                  <p className="text-sm text-gray-600">Email</p>
+                <div className="min-w-0 flex-1">
+                  <p className="text-sm text-gray-600 mb-1">Email</p>
                   <a 
                     href="mailto:nabhisheknabhishek56@gmail.com"
-                    className="text-gray-900 font-medium hover:text-blue-600 transition-colors"
+                    className="text-gray-900 font-medium hover:text-blue-600 transition-colors break-all"
                   >
                     nabhisheknabhishek56@gmail.com
                   </a>
@@ -220,13 +220,13 @@ const Contact = () => {
               {/* Phone */}
               <motion.div 
                 whileHover={{ scale: 1.02 }}
-                className="flex items-center p-4 bg-white rounded-lg shadow-md border border-gray-100"
+                className="flex items-center p-4 bg-white rounded-lg shadow-md border border-gray-100 hover:shadow-lg transition-all duration-200"
               >
-                <div className="w-10 h-10 bg-gradient-to-br from-green-500 to-green-600 rounded-full flex items-center justify-center text-white mr-4">
-                  <FaPhoneAlt size={16} />
+                <div className="w-12 h-12 bg-gradient-to-br from-green-500 to-green-600 rounded-full flex items-center justify-center text-white mr-4 flex-shrink-0">
+                  <FaPhoneAlt size={18} />
                 </div>
-                <div>
-                  <p className="text-sm text-gray-600">Phone</p>
+                <div className="min-w-0 flex-1">
+                  <p className="text-sm text-gray-600 mb-1">Phone</p>
                   <a 
                     href="tel:+916301859369"
                     className="text-gray-900 font-medium hover:text-green-600 transition-colors"
@@ -251,7 +251,7 @@ const Contact = () => {
                     href={social.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={`w-12 h-12 ${social.color} rounded-full flex items-center justify-center text-white transition-all duration-200 shadow-lg`}
+                    className={`w-12 h-12 ${social.color} rounded-full flex items-center justify-center text-white transition-all duration-200 shadow-lg hover:shadow-xl`}
                   >
                     {social.icon}
                   </motion.a>
