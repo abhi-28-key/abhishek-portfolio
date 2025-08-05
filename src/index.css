@@ -253,19 +253,81 @@ button {
   background: rgba(255, 255, 255, 0.95);
 }
 
-@media (max-width: 768px) {
+/* Responsive Design - Mobile First Approach */
+
+/* Large Desktop (1200px and up) */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1200px;
+  }
+  
+  .container-wide {
+    max-width: 1400px;
+  }
+  
+  .section-title {
+    font-size: 3.5rem;
+  }
+}
+
+/* Desktop (1024px to 1199px) */
+@media (max-width: 1199px) and (min-width: 1024px) {
+  .container {
+    max-width: 1000px;
+  }
+  
+  .container-wide {
+    max-width: 1200px;
+  }
+}
+
+/* Tablet (768px to 1023px) */
+@media (max-width: 1023px) and (min-width: 768px) {
+  .section {
+    padding: 5rem 0;
+  }
+  
+  .section-title {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+  }
+  
+  .container, .container-wide {
+    padding: 0 2rem;
+  }
+  
+  .card {
+    padding: 2rem;
+  }
+  
+  #home {
+    min-height: 100vh;
+    padding: 3rem 0;
+  }
+  
+  #about, #projects, #skills, #hobbies, #contact {
+    padding: 5rem 0;
+  }
+}
+
+/* Mobile (480px to 767px) */
+@media (max-width: 767px) and (min-width: 480px) {
   .section {
     padding: 4rem 0;
     min-height: auto;
   }
   
   .section-title {
-    font-size: 2rem;
-    margin-bottom: 2rem;
+    font-size: 2.25rem;
+    margin-bottom: 2.5rem;
   }
   
   .container, .container-wide {
     padding: 0 1.5rem;
+  }
+  
+  .card {
+    padding: 1.75rem;
   }
   
   #home {
@@ -275,6 +337,73 @@ button {
   
   #about, #projects, #skills, #hobbies, #contact {
     padding: 4rem 0;
+  }
+  
+  /* Mobile-specific adjustments */
+  .btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.95rem;
+  }
+  
+  .grid {
+    gap: 1.5rem;
+  }
+}
+
+/* Small Mobile (320px to 479px) */
+@media (max-width: 479px) {
+  .section {
+    padding: 3rem 0;
+    min-height: auto;
+  }
+  
+  .section-title {
+    font-size: 1.875rem;
+    margin-bottom: 2rem;
+  }
+  
+  .container, .container-wide {
+    padding: 0 1rem;
+  }
+  
+  .card {
+    padding: 1.5rem;
+  }
+  
+  #home {
+    min-height: 100vh;
+    padding: 1.5rem 0;
+  }
+  
+  #about, #projects, #skills, #hobbies, #contact {
+    padding: 3rem 0;
+  }
+  
+  /* Small mobile-specific adjustments */
+  .btn {
+    padding: 0.625rem 1.25rem;
+    font-size: 0.875rem;
+  }
+  
+  .grid {
+    gap: 1rem;
+  }
+  
+  /* Text size adjustments for small screens */
+  h1 {
+    font-size: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.75rem;
+  }
+  
+  h3 {
+    font-size: 1.5rem;
+  }
+  
+  p {
+    font-size: 0.95rem;
   }
 }
 
@@ -303,4 +432,56 @@ button {
 
 .animate-pulse-glow {
   animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Additional responsive improvements */
+@media (max-width: 640px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+  .card {
+    padding: 1.5rem;
+  }
+  
+  .btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.875rem;
+  }
+  
+  /* Improve touch targets on mobile */
+  .btn, button, a {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  
+  /* Better spacing for mobile */
+  .section {
+    padding: 3rem 0;
+  }
+  
+  .section-title {
+    font-size: 1.875rem;
+    margin-bottom: 2rem;
+  }
+}
+
+/* Landscape mobile improvements */
+@media (max-width: 767px) and (orientation: landscape) {
+  .section {
+    padding: 2rem 0;
+  }
+  
+  #home {
+    min-height: 100vh;
+    padding: 1rem 0;
+  }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .card {
+    border-width: 0.5px;
+  }
 } 

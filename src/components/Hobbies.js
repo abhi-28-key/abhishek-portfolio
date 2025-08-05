@@ -70,7 +70,7 @@ const Hobbies = () => {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          className="grid grid-cols-1 lg:grid-cols-2 gap-12"
+          className="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12"
         >
           {hobbies.map((hobby, index) => (
             <motion.div

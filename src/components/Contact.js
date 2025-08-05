@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { FaGithub, FaLinkedin, FaYoutube, FaEnvelope, FaUser, FaComment } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaYoutube, FaEnvelope, FaUser, FaComment, FaPhoneAlt } from 'react-icons/fa';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -86,7 +86,7 @@ const Contact = () => {
           Get In Touch
         </motion.h2>
 
-        <div className="grid lg:grid-cols-2 gap-16">
+        <div className="grid md:grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
           {/* Contact Form */}
           <motion.div
             variants={containerVariants}
@@ -190,6 +190,51 @@ const Contact = () => {
                 I'm always open to discussing new opportunities, interesting projects, 
                 or just having a chat about technology and music. Feel free to reach out!
               </p>
+            </motion.div>
+
+            {/* Contact Information */}
+            <motion.div variants={itemVariants} className="space-y-4">
+              <h4 className="text-lg font-semibold text-gray-900 mb-4">
+                Contact Information
+              </h4>
+              
+              {/* Email */}
+              <motion.div 
+                whileHover={{ scale: 1.02 }}
+                className="flex items-center p-4 bg-white rounded-lg shadow-md border border-gray-100"
+              >
+                <div className="w-10 h-10 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center text-white mr-4">
+                  <FaEnvelope size={16} />
+                </div>
+                <div>
+                  <p className="text-sm text-gray-600">Email</p>
+                  <a 
+                    href="mailto:nabhisheknabhishek56@gmail.com"
+                    className="text-gray-900 font-medium hover:text-blue-600 transition-colors"
+                  >
+                    nabhisheknabhishek56@gmail.com
+                  </a>
+                </div>
+              </motion.div>
+
+              {/* Phone */}
+              <motion.div 
+                whileHover={{ scale: 1.02 }}
+                className="flex items-center p-4 bg-white rounded-lg shadow-md border border-gray-100"
+              >
+                <div className="w-10 h-10 bg-gradient-to-br from-green-500 to-green-600 rounded-full flex items-center justify-center text-white mr-4">
+                  <FaPhoneAlt size={16} />
+                </div>
+                <div>
+                  <p className="text-sm text-gray-600">Phone</p>
+                  <a 
+                    href="tel:+916301859369"
+                    className="text-gray-900 font-medium hover:text-green-600 transition-colors"
+                  >
+                    +91 6301859369
+                  </a>
+                </div>
+              </motion.div>
             </motion.div>
 
             {/* Social Links */}

@@ -61,7 +61,7 @@ const About = () => {
           About Me
         </motion.h2>
 
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+        <div className="grid md:grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Text Content */}
           <motion.div
             variants={containerVariants}
@@ -98,7 +98,7 @@ const About = () => {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
-            className="grid grid-cols-1 sm:grid-cols-2 gap-8"
+            className="grid grid-cols-1 sm:grid-cols-2 gap-6 lg:gap-8"
           >
             {features.map((feature, index) => (
               <motion.div

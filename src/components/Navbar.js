@@ -45,7 +45,7 @@ const Navbar = () => {
         <div className="flex items-center justify-between h-16">
           <motion.div
             whileHover={{ scale: 1.05 }}
-            className="text-xl font-bold"
+            className="text-lg sm:text-xl font-bold"
           >
             <span style={{ background: 'var(--gradient-hero)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', backgroundClip: 'text' }}>
               ABISHEK
@@ -53,7 +53,7 @@ const Navbar = () => {
           </motion.div>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex space-x-8">
+          <div className="hidden lg:flex space-x-6 xl:space-x-8">
             {navItems.map((item) => (
               <motion.button
                 key={item.name}
@@ -71,7 +71,7 @@ const Navbar = () => {
           <motion.button
             whileTap={{ scale: 0.95 }}
             onClick={() => setIsOpen(!isOpen)}
-            className="md:hidden text-gray-700"
+            className="lg:hidden text-gray-700"
           >
             {isOpen ? <FaTimes size={24} /> : <FaBars size={24} />}
           </motion.button>
@@ -85,7 +85,7 @@ const Navbar = () => {
             height: isOpen ? 'auto' : 0
           }}
           transition={{ duration: 0.3 }}
-          className="md:hidden overflow-hidden bg-white border-t border-gray-200"
+          className="lg:hidden overflow-hidden bg-white border-t border-gray-200"
         >
           <div className="py-4 space-y-2">
             {navItems.map((item) => (

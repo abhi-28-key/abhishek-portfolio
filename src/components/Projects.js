@@ -68,7 +68,7 @@ const Projects = () => {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          className="grid lg:grid-cols-2 gap-12"
+          className="grid md:grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12"
         >
           {projects.map((project) => (
             <motion.div
