@@ -12,7 +12,7 @@ const Projects = () => {
              features: ["🎵 Piano Learning", "💎 Premium Content", "👥 User Tracking", "📥 Downloadable Resources", "📱 YouTube Integration", "💳 Payment (Stripe)", "📊 Admin Panel", "📬 Feedback & Progress Tracker"],
              tech: ["⚛️ React", "🟩 Node.js", "🍃 MongoDB", "💳 Stripe", "☁️ Firebase (for login/email)"],
       github: "https://github.com",
-      live: "https://abhimusickeys.com",
+      live: "https://abhimusickeys.in/",
       color: "from-purple-500 to-pink-500"
     },
     {
@@ -23,7 +23,7 @@ const Projects = () => {
              features: ["Subdomain Enumeration", "Gau Reconnaissance", "CLI Interface"],
       tech: ["Python", "Bash", "APIs", "CLI"],
       github: "https://github.com",
-      live: null,
+      live: "https://bugrecon.vercel.app/",
       color: "from-green-500 to-blue-500"
     }
   ];
@@ -60,7 +60,7 @@ const Projects = () => {
           viewport={{ once: true }}
           className="section-title"
         >
-          Featured Projects
+          My Projects
         </motion.h2>
 
         <motion.div
